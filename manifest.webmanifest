@@ -1,0 +1,17 @@
+{
+  "name": "مكتب بناء",
+  "short_name": "حاسبة البناء",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/calculator/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#10233a",
+  "icons": [
+    {
+      "src": "/assets/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

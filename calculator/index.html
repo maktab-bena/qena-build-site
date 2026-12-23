@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة تكلفة البناء في قنا الجديدة | التكلفة وكميات المواد فورًا</title>
+<meta name="description" content="احسب تكلفة بناء بيتك في قنا الجديدة وكميات الأسمنت والحديد والطوب والرمل والسن فورًا وبدون تسجيل. اختر النموذج أو مساحتك والأدوار والمراحل.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://build.mosastore.online/calculator/">
+<meta name="theme-color" content="#10233a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="مكتب بناء">
+<meta property="og:title" content="حاسبة تكلفة البناء في قنا الجديدة | التكلفة وكميات المواد فورًا">
+<meta property="og:description" content="احسب تكلفة بناء بيتك في قنا الجديدة وكميات الأسمنت والحديد والطوب والرمل والسن فورًا وبدون تسجيل. اختر النموذج أو مساحتك والأدوار والمراحل.">
+<meta property="og:url" content="https://build.mosastore.online/calculator/">
+<meta property="og:image" content="https://build.mosastore.online/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/main.css?v=20261223134334">
+
+</head>
+<body class="calc-page">
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="/" aria-label="الصفحة الرئيسية">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#10233a"/><rect x="8" y="12" width="32" height="5" rx="1.2" fill="#f2a516"/><rect x="12" y="17" width="5" height="19" fill="#fff"/><rect x="31" y="17" width="5" height="19" fill="#fff"/><rect x="6" y="36" width="36" height="3.2" rx="1" fill="#8fa6bf"/></svg>
+      <span class="brand-txt"><span class="brand-name" data-bind="officeName">مكتب بناء</span><span class="brand-sub" data-bind="tagline">لخدمات البناء والتشييد – قنا الجديدة</span></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+      <a href="/">الرئيسية</a>
+      <a href="/calculator/" aria-current="page">الحاسبة</a>
+      <a href="/services/">الخدمات</a>
+      <a href="/packages/">الباقات</a>
+      <a href="/models/">النماذج</a>
+      <a href="/faq/">الأسئلة</a>
+      <a href="/contact/">تواصل</a>
+    </nav>
+    <a class="btn btn-cta header-cta" href="/calculator/">احسب التكلفة</a>
+    <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="main">
+<section class="page-head no-print">
+  <div class="wrap">
+    <div class="crumbs"><a href="/">الرئيسية</a> › الحاسبة</div>
+    <h1>حاسبة تكلفة البناء</h1>
+    <p>اختر الموقع والمساحة والأدوار والمراحل، والنتيجة تتحدث فورًا. لا نطلب أي بيانات قبل أن ترى التكلفة.</p>
+  </div>
+</section>
+
+<div class="wrap calc-layout">
+  <div class="calc-inputs" id="calcInputs">
+    <section class="calc-step">
+      <h2><span class="n">1</span> أين ستبني؟</h2>
+      <div class="choices" role="radiogroup" aria-label="الموقع">
+        <label class="choice"><input type="radio" name="location" value="inside"><span>داخل قنا الجديدة<small>أسعار معلنة للنماذج</small></span></label>
+        <label class="choice" id="outsideChoice"><input type="radio" name="location" value="outside"><span>خارج قنا الجديدة<small>كميات فورية + تسعير خاص</small></span></label>
+      </div>
+      <div class="field" id="placeField" hidden style="margin-top:14px">
+        <label for="place">اكتب مدينتك أو قريتك</label>
+        <input type="text" id="place" maxlength="80" autocomplete="address-level2" placeholder="اسم المدينة أو القرية">
+      </div>
+    </section>
+
+    <section class="calc-step">
+      <h2><span class="n">2</span> المساحة</h2>
+      <div class="choices" id="modelChoices" role="radiogroup" aria-label="النموذج"></div>
+      <div class="field" id="areaField" hidden style="margin-top:14px">
+        <label for="floorArea">مساحة الدور الواحد (م²)</label>
+        <input type="number" id="floorArea" inputmode="decimal" min="20" max="5000" step="1" placeholder="مثال: 150">
+        <div class="hint">اكتب مساحة البناء للدور الواحد، وليس مساحة الأرض.</div>
+      </div>
+      <p class="small muted" id="areaInfo" style="margin:12px 0 0"></p>
+    </section>
+
+    <section class="calc-step">
+      <h2><span class="n">3</span> عدد الأدوار</h2>
+      <div class="floors" id="floorChoices" role="radiogroup" aria-label="عدد الأدوار"></div>
+    </section>
+
+    <section class="calc-step">
+      <h2><span class="n">4</span> المراحل المطلوبة</h2>
+      <p class="small muted" style="margin-top:-6px">اختيار سريع:</p>
+      <div class="presets" id="presets"></div>
+      <div class="svc-list" id="svcList"></div>
+    </section>
+  </div>
+
+  <aside class="results" id="results" aria-live="polite">
+    <div class="print-head">
+      <strong data-bind="officeName">مكتب بناء</strong> – <span data-bind="tagline"></span><br>
+      نتيجة حاسبة التكلفة · <span class="num" id="printDate"></span> · <span data-bind="phoneDisplay"></span>
+    </div>
+    <div class="res-card">
+      <div class="res-head">
+        <div class="total-label">إجمالي تكلفة الأعمال المختارة</div>
+        <div class="total"><span class="num" id="resTotal">—</span> <small style="font-size:17px" data-bind="currency">جنيه</small></div>
+        <span class="kind" id="resKind"></span>
+      </div>
+      <div class="res-body">
+        <div class="res-sum" id="resSummary"><span class="loading-note">جاري تحميل الأسعار المعتمدة… قد يأخذ بضع ثوانٍ في أول فتح.</span></div>
+        <div id="resError" class="err-box" hidden></div>
+        <table class="res-lines" id="resLines"></table>
+        <ul class="res-notes" id="resNotes"></ul>
+        <div class="res-section" id="qtySection" hidden>
+          <h3>الكميات التقديرية للمواد</h3>
+          <p class="small muted" id="qtySource" style="margin:0"></p>
+          <table class="qty-table"><thead><tr><th>المادة</th><th style="text-align:left">الكمية</th><th style="text-align:left">النطاق</th></tr></thead><tbody id="qtyBody"></tbody></table>
+        </div>
+        <div class="res-section" id="termsSection" hidden>
+          <h3>ما يشمله السعر والشروط</h3>
+          <ul class="small" id="termsList" style="padding-inline-start:18px;margin:0"></ul>
+        </div>
+        <p class="small muted" style="margin:14px 0 0" id="resDates"></p>
+      </div>
+      <div class="res-actions">
+        <button class="btn btn-cta" type="button" id="orderBtn">أريد طلب تنفيذ هذه الأعمال</button>
+        <div class="row">
+          <a class="btn btn-wa" id="waResult" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.4.7 4.6 1.9 6.6L3.3 29l7.1-1.9c1.9 1 4 1.6 6.2 1.6 6.9 0 12.6-5.6 12.6-12.6S23 3 16 3zm0 23.4c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.2 1.1 1.1-4.1-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.8C5 9.8 9.9 5 16 5s10.9 4.8 10.9 10.6S22 26.4 16 26.4zm6-7.9c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1.1-1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg> أرسل على واتساب</a>
+          <button class="btn btn-line" type="button" id="printBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9V3h10v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/></svg> طباعة / PDF</button>
+        </div>
+      </div>
+    </div>
+
+    <section class="order" id="orderBox" hidden>
+      <h2>طلب تنفيذ الأعمال</h2>
+      <p class="small muted">سنتواصل معك لتحديد موعد المعاينة وتأكيد السعر كتابيًا. إرسال الطلب ليس تعاقدًا ملزمًا.</p>
+      <form id="orderForm" novalidate>
+        <div class="field"><label for="oName">الاسم</label><input type="text" id="oName" autocomplete="name" maxlength="60" required></div>
+        <div class="field"><label for="oPhone">رقم الهاتف</label><input type="tel" id="oPhone" inputmode="tel" autocomplete="tel" maxlength="15" placeholder="01xxxxxxxxx" required></div>
+        <label class="check"><input type="checkbox" id="oSameWa" checked> رقم الواتساب هو نفس رقم الهاتف</label>
+        <div class="field" id="oWaField" hidden><label for="oWa">رقم الواتساب</label><input type="tel" id="oWa" inputmode="tel" maxlength="15" placeholder="01xxxxxxxxx"></div>
+        <div class="field"><label for="oStart">موعد البناء المتوقع</label>
+          <select id="oStart">
+            <option value="">اختر</option>
+            <option>خلال شهر</option><option>خلال 1 – 3 شهور</option><option>خلال 3 – 6 شهور</option><option>بعد أكثر من 6 شهور</option><option>غير محدد</option>
+          </select></div>
+        <div class="field"><label for="oNotes">ملاحظات (اختياري)</label><textarea id="oNotes" maxlength="600"></textarea></div>
+        <div class="hp" aria-hidden="true"><label>اترك هذا فارغًا<input type="text" id="oWebsite" tabindex="-1" autocomplete="off"></label></div>
+        <label class="check"><input type="checkbox" id="oPrivacy"> <span>أوافق على <a href="/privacy/" target="_blank">سياسة الخصوصية</a> وعلى التواصل معي بخصوص هذا الطلب.</span></label>
+        <label class="check"><input type="checkbox" id="oMarketing"> <span>أوافق على استلام عروض وتحديثات الأسعار (اختياري).</span></label>
+        <div class="err" id="orderErr" role="alert" style="color:var(--bad);font-weight:600;margin:6px 0"></div>
+        <button class="btn btn-cta" type="submit" id="orderSubmit" style="width:100%">إرسال الطلب</button>
+      </form>
+      <div id="orderDone" class="order-done" hidden></div>
+    </section>
+  </aside>
+</div>
+
+<div class="mobile-bar" id="mobileBar">
+  <div><small style="display:block;color:#cfd8e3;font-size:13px">الإجمالي</small><b class="num" id="mbTotal">—</b></div>
+  <a class="btn btn-cta" href="#results">شوف التفاصيل</a>
+</div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4 data-bind="officeName">مكتب بناء</h4>
+        <p data-bind="tagline">لخدمات البناء والتشييد – قنا الجديدة</p>
+        <p>ابنِ بيتك وأنت تعرف تكلفته مسبقًا.</p>
+      </div>
+      <div>
+        <h4>روابط</h4>
+        <ul>
+          <li><a href="/calculator/">حاسبة تكلفة البناء</a></li>
+          <li><a href="/services/">الخدمات</a></li>
+          <li><a href="/packages/">الباقات</a></li>
+          <li><a href="/faq/">الأسئلة الشائعة</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>تواصل</h4>
+        <ul>
+          <li>واتساب: <a class="num" data-bind-wa href="https://wa.me/201065381919" data-bind="phoneDisplay">01065381919</a></li>
+          <li>هاتف: <a class="num" data-bind-tel href="tel:01065381919" data-bind="phoneDisplay">01065381919</a></li>
+          <li><a href="/privacy/">سياسة الخصوصية</a> · <a href="/terms/">شروط الاستخدام</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© <span class="num">2026</span> <span data-bind="officeName">مكتب بناء</span></div>
+  </div>
+</footer>
+
+<a class="wa-float" id="waFloat" href="https://wa.me/201065381919" target="_blank" rel="noopener" aria-label="تواصل معنا على واتساب"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.4.7 4.6 1.9 6.6L3.3 29l7.1-1.9c1.9 1 4 1.6 6.2 1.6 6.9 0 12.6-5.6 12.6-12.6S23 3 16 3zm0 23.4c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.2 1.1 1.1-4.1-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.8C5 9.8 9.9 5 16 5s10.9 4.8 10.9 10.6S22 26.4 16 26.4zm6-7.9c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1.1-1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+
+<div class="consent" id="consentBar" hidden>
+  <div class="wrap">
+    <p>نستخدم Google Analytics لمعرفة عدد الزوار وتحسين الموقع، ولا يعمل إلا بموافقتك. التفاصيل في <a href="/privacy/">سياسة الخصوصية</a>.</p>
+    <div class="btns"><button class="btn btn-dark" id="consentYes" type="button">موافق</button><button class="btn btn-line" id="consentNo" type="button">لا شكرًا</button></div>
+  </div>
+</div>
+
+<script src="/assets/js/config.js?v=20261223134334"></script>
+<script src="/assets/js/demo-data.js?v=20261223134334"></script>
+<script src="/assets/js/calc.js?v=20261223134334"></script>
+<script src="/assets/js/data.js?v=20261223134334"></script>
+<script src="/assets/js/site.js?v=20261223134334"></script>
+<script src="/assets/js/whatsapp.js?v=20261223134334"></script>
+<script src="/assets/js/api.js?v=20261223134334"></script>
+<script src="/assets/js/calculator.js?v=20261223134334"></script>
+</body>
+</html>
